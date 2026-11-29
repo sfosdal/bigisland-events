@@ -1678,6 +1678,53 @@
    "time": "19:00",
    "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-11-27-19-00",
    "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Experience the Magic of The Nutcracker! 🩰🎄✨",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://kingsshops.com/event/experience-the-magic-of-the-nutcracker-%F0%9F%A9%B0-%F0%9F%8E%84-%E2%9C%A8/"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "url": "https://hilo.hawaii.edu/news/view/17477",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Free Holiday Matinee: Elf",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/free-holiday-matinee-elf/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "‘Ohana Movie Night Sponsored by Olukai",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/ohana-movie-night-sponsored-by-olukai/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-11-28-19-00",
+   "type": "concert"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17474",
+   "type": "arts"
   }
  ]
 }
