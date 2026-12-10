@@ -2059,6 +2059,30 @@
    "time": "19:00",
    "url": "https://hilopalace.com/palace-event/the-blind-boys-of-alabama/",
    "type": "concert"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-09",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Soaring on Winter Winds",
+   "date": "2026-12-09",
+   "time": "12:15",
+   "url": "https://hilopalace.com/palace-event/soaring-on-winter-winds/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-09-17-00",
+   "type": "concert"
   }
  ]
 }
