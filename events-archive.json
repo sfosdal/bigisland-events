@@ -2083,6 +2083,22 @@
    "time": "17:00",
    "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-09-17-00",
    "type": "concert"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Mālama ‘Aimakapā Community Workday",
+   "date": "2026-12-10",
+   "time": "08:30",
+   "url": "https://www.nps.gov/kaho/getinvolved/volunteer.htm",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Whose Live Anyway?",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://kahilu.org/events/whose-live-anyway/",
+   "type": "arts"
   }
  ]
 }
