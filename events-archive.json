@@ -2099,6 +2099,30 @@
    "time": "19:00",
    "url": "https://kahilu.org/events/whose-live-anyway/",
    "type": "arts"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Aloha Friday Cultural Activities — Gallery",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "url": "https://volcanoartcenter.org/ep-events/aloha-friday-cultural-activities-19/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet 2026",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-11-19-00",
+   "type": "concert"
   }
  ]
 }
