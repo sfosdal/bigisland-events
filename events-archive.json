@@ -2123,6 +2123,77 @@
    "time": "19:00",
    "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-11-19-00",
    "type": "concert"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "ʻAlalā Recovery Talk at Kahuku",
+   "date": "2026-12-12",
+   "time": "09:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146952",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-12-10-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Hula Kahiko in the Park — Gallery",
+   "date": "2026-12-12",
+   "time": "10:30",
+   "url": "https://volcanoartcenter.org/ep-events/hula-kahiko-in-the-park-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "HOME",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://kahilu.org/events/home/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "The DEATH Show",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/the-death-show",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Jazz in the Forest with JP Thoma & the Jazztones",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://volcanoartcenter.org/ep-events/jazz-in-the-forest-with-jp-thoma-the-jazztones/",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Special Performance ft. Hawaii Irish Dance",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/special-performance-ft-hawaii-irish-dance-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet 2026",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
   }
  ]
 }
