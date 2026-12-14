@@ -2194,6 +2194,30 @@
    "time": "19:00",
    "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
    "type": "concert"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Kalani Peʻa – Hawaiian Christmas Show",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://kahilu.org/events/kalani-pe%ca%bba-hawaiian-christmas-show/",
+   "type": "arts"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-13-17-00",
+   "type": "concert"
   }
  ]
 }
