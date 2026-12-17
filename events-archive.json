@@ -2250,6 +2250,53 @@
    "time": "19:00",
    "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-15-19-00",
    "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-16/",
+   "type": "community"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "Script & Sip",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://kahilu.org/events/script-sip/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Noʻeau Hoʻoniho (Skillful Setting of Stones) with Benson Chong",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=129838",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-16-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Hula & Cultural Demonstrations 2026",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/hula-and-cultural-demonstrations-2026/"
   }
  ]
 }
