@@ -2455,6 +2455,46 @@
    "time": "19:00",
    "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-19-19-00",
    "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-20/",
+   "type": "community"
+  },
+  {
+   "venue": "Afook-Chinen Civic Auditorium",
+   "title": "Vulcans Women's Basketball vs Rockhurst Hawks",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "url": "https://uhhilo.universitytickets.com/w/event.aspx?id=1727",
+   "type": "sports"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Jake Shimabukuro",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "url": "https://hilopalace.com/palace-event/jake-shimabukuro/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Avengers Doomsday",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/avengers-doomsday-2026-12-20-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "‘Ohana Movie Night",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/holiday-movie-night/",
+   "type": "community"
   }
  ]
 }
